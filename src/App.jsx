@@ -150,6 +150,17 @@ export default function App() {
           {activeProject === 'lb' && <LoadBalancerSimulation />}
           {activeProject === 'trade' && <TradingEngine />}
         </div>
+        {/* ── FOOTER TIMESTAMP ── */}
+        <footer style={{ marginTop: 'auto', paddingTop: '40px', textAlign: 'center' }}>
+          <div style={{ 
+            fontSize: '11px', 
+            color: isDarkMode ? '#475569' : '#94a3b8', 
+            fontWeight: '500',
+            letterSpacing: '0.05em' 
+          }}>
+            SYSTEMS_INFRASTRUCTURE_V2 // LAST_SYNC: {new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+          </div>
+        </footer>
       </main>
       
     </div>
